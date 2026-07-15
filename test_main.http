@@ -1,0 +1,15 @@
+### 根路径测试
+GET http://127.0.0.1:8000/
+Accept: application/json
+
+### 测试接口（验证代码是否生效）
+GET http://127.0.0.1:8000/test
+Accept: application/json
+
+### 获取新闻分类
+GET http://127.0.0.1:8000/api/news/categories
+Accept: application/json
+
+### 获取新闻列表
+GET http://127.0.0.1:8000/api/news/list?categoryId=1&page=1&pageSize=10
+Accept: application/json

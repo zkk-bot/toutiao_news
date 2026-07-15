@@ -1,0 +1,51 @@
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# Claude私有配置
+.claude/settings.local.json
+.claude/history/
+.claude/cache/
+.claude/sessions/
+!.claude/settings.json
+
+# 向量库、本地缓存（体积巨大禁止上传）
+cache/
+chroma_db/
+
+# 真实密钥文件
+.env
+!.env.example
+
+# IDE缓存
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 系统文件
+Thumbs.db
+.DS_Store
+
+# 前端依赖
+Frontend/node_modules/
+Frontend/dist/
+Frontend/build/
+
+# 日志文件
+*.log
+logs/
+
+# 数据库文件
+*.db
+*.sqlite3
